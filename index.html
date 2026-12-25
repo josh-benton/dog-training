@@ -98,10 +98,10 @@ nav .sos span{width:60px;height:60px;border-radius:50%;background:var(--sos);col
 .num li{counter-increment:n;position:relative;padding:0 0 14px 42px}
 .num li:before{content:counter(n);position:absolute;left:0;top:0;width:29px;height:29px;border-radius:50%;background:var(--fill);display:grid;place-items:center;font-weight:800;font-size:15px}
 .num li.now:before{background:var(--go);color:var(--ongo)}.num b{display:block}
-dialog{border:0;padding:0;margin:auto auto 0;width:100%;max-width:620px;max-height:calc(100dvh - 30px - env(safe-area-inset-top));border-radius:26px 26px 0 0;background:var(--card);color:var(--ink);overscroll-behavior:contain}
+dialog{border:0;padding:0;margin:auto auto 0;width:100%;max-width:620px;max-height:calc(100dvh - 30px - env(safe-area-inset-top));border-radius:26px 26px 0 0;background:var(--card);color:var(--ink);overscroll-behavior:contain;scroll-padding-top:80px}
 dialog::backdrop{background:#04111ca8}
-.sheet{padding:18px 18px calc(22px + env(safe-area-inset-bottom))}
-.sheet header{all:unset;display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.sheet{padding:0 18px calc(22px + env(safe-area-inset-bottom))}
+.sheet header{all:unset;display:flex;align-items:center;gap:10px;position:sticky;top:0;z-index:3;background:var(--card);margin:0 -18px 2px;padding:16px 18px 12px}
 .sheet header h2{flex:1;font-size:24px;line-height:1.15;font-weight:800}
 .sheet .round{background:var(--fill);color:var(--ink)}
 .big{font-size:20px}.big li{padding-left:48px;padding-bottom:16px}.big li:before{width:34px;height:34px;font-size:17px;background:var(--sos);color:#fff}
